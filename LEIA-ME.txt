@@ -1,0 +1,29 @@
+MEU PLAYER PESSOAL — PROJETO ANDROID NATIVO (v1.1)
+
+Projeto reconstruído em Kotlin nativo a partir do HTML enviado. A interface e a reprodução não usam HTML, CSS ou WebView.
+
+RECURSOS INCLUÍDOS NESTA VERSÃO:
+- Leitura de MP3 em pastas/subpastas escolhidas pelo seletor nativo Android (SAF).
+- Organização por CDs/pastas, com capas JPG/JPEG/PNG/WEBP encontradas dentro de cada pasta.
+- Reprodução, pausa, faixa anterior/próxima, barra de progresso e avanço automático.
+- Modos de reprodução, repetição e reprodução aleatória.
+- Criador de toque: seleção de início/fim, decodificação de áudio pelo codec do Android e exportação de WAV PCM.
+- Mini-player flutuante sobre outros aplicativos, arrastável. O Android exige que o usuário autorize “Sobrepor a outros apps” na primeira utilização.
+- Reprodução em segundo plano com serviço em primeiro plano e notificação persistente.
+- Equalizador e ganho extra usando os efeitos de áudio disponíveis no aparelho.
+- Temas de cores.
+- Controle de áudio mono por parâmetro do sistema: é dependente do fabricante/versão do Android e alguns aparelhos ignoram esse comando. Se não funcionar, use a opção “Áudio mono” nas configurações de Acessibilidade do Android.
+
+COMO GERAR O APK:
+1. Instale Android Studio recente e JDK 17.
+2. Extraia a pasta MeuPlayerPessoal_Android.
+3. No Android Studio, abra a pasta raiz do projeto.
+4. Aguarde a sincronização do Gradle e a instalação das dependências.
+5. Selecione Build > Build Bundle(s) / APK(s) > Build APK(s).
+6. APK de teste: app/build/outputs/apk/debug/app-debug.apk
+
+IMPORTANTE:
+- Este pacote contém o projeto-fonte Android nativo, não um APK compilado.
+- A compilação exige Android SDK/Gradle no Android Studio. Não foi possível executar uma compilação Android neste ambiente.
+- A primeira utilização do mini-player exige autorização de sobreposição.
+- A reprodução em segundo plano depende da permissão/gestão de bateria do aparelho.
